@@ -1,0 +1,6 @@
+git add .
+git commit -m "Added notes from development branch"
+
+git add .
+gitcommit -m "Added notes from testing branch"
+
